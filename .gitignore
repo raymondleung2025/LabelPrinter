@@ -1,0 +1,22 @@
+# Build outputs
+TFT_ILI9341_CDC/obj/
+TFT_ILI9341_CDC/firmware/
+*.o
+*.d
+*.elf
+*.map
+*.hex
+*.bin
+*.lst
+*.su
+
+# Local secrets (copy the .example files)
+TFT_ILI9341_CDC/User/board/label_report_cfg.h
+deploy/lbs2addr/config.php
+deploy/lbs2addr/cache/
+deploy/lbs2addr/test.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
