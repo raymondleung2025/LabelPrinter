@@ -15,6 +15,7 @@ TFT_ILI9341_CDC/User/board/label_report_cfg.h
 deploy/lbs2addr/config.php
 deploy/lbs2addr/cache/
 deploy/lbs2addr/test.json
+label_printer_site/config.php
 
 # OS / editor
 .DS_Store
